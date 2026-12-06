@@ -1,0 +1,65 @@
+Monitor serial de Wokwi. 5 de diciembre de 2026, hora de Perú.
+Extractos de los ensayos. Cada caso inició con el acumulado en cero.
+
+[H1]
+T=26.9 C | HR=75.0 % | Lluvia=0.00 mm | Pulsos=0 | Alarma=NO
+T=26.9 C | HR=75.0 % | Lluvia=0.00 mm | Pulsos=0 | Alarma=NO
+T=26.9 C | HR=75.0 % | Lluvia=0.00 mm | Pulsos=0 | Alarma=NO
+
+[H2]
+T=24.0 C | HR=92.0 % | Lluvia=0.00 mm | Pulsos=0 | Alarma=NO
+PULSO | Lluvia=0.20 mm | Pulsos=1 | Alarma=SI
+PULSO | Lluvia=0.40 mm | Pulsos=2 | Alarma=SI
+PULSO | Lluvia=0.60 mm | Pulsos=3 | Alarma=SI
+PULSO | Lluvia=0.80 mm | Pulsos=4 | Alarma=SI
+PULSO | Lluvia=1.00 mm | Pulsos=5 | Alarma=SI
+PULSO | Lluvia=1.20 mm | Pulsos=6 | Alarma=SI
+T=24.0 C | HR=92.0 % | Lluvia=1.20 mm | Pulsos=6 | Alarma=SI
+
+[H3]
+T=23.6 C | HR=91.0 % | Lluvia=0.00 mm | Pulsos=0 | Alarma=NO
+PULSO | Lluvia=0.20 mm | Pulsos=1 | Alarma=SI
+PULSO | Lluvia=0.40 mm | Pulsos=2 | Alarma=SI
+PULSO | Lluvia=0.60 mm | Pulsos=3 | Alarma=SI
+PULSO | Lluvia=0.80 mm | Pulsos=4 | Alarma=SI
+PULSO | Lluvia=1.00 mm | Pulsos=5 | Alarma=SI
+T=23.6 C | HR=91.0 % | Lluvia=1.00 mm | Pulsos=5 | Alarma=SI
+
+[T1]
+T=25.0 C | HR=98.0 % | Lluvia=0.00 mm | Pulsos=0 | Alarma=NO
+T=25.0 C | HR=98.0 % | Lluvia=0.00 mm | Pulsos=0 | Alarma=NO
+T=25.0 C | HR=98.0 % | Lluvia=0.00 mm | Pulsos=0 | Alarma=NO
+
+[T2]
+PULSO | Lluvia=0.20 mm | Pulsos=1 | Alarma=SI
+REARME | Lluvia=0.20 mm | Pulsos=1 | Alarma=NO
+PULSO | Lluvia=0.40 mm | Pulsos=2 | Alarma=SI
+
+[T3]
+PULSO | Lluvia=0.20 mm | Pulsos=1 | Alarma=SI
+REARME | Lluvia=0.20 mm | Pulsos=1 | Alarma=NO
+PULSO | Lluvia=0.40 mm | Pulsos=2 | Alarma=SI
+REARME | Lluvia=0.40 mm | Pulsos=2 | Alarma=NO
+PULSO | Lluvia=0.60 mm | Pulsos=3 | Alarma=SI
+REARME | Lluvia=0.60 mm | Pulsos=3 | Alarma=NO
+PULSO | Lluvia=0.80 mm | Pulsos=4 | Alarma=SI
+REARME | Lluvia=0.80 mm | Pulsos=4 | Alarma=NO
+PULSO | Lluvia=1.00 mm | Pulsos=5 | Alarma=SI
+REARME | Lluvia=1.00 mm | Pulsos=5 | Alarma=NO
+PULSO | Lluvia=1.20 mm | Pulsos=6 | Alarma=SI
+REARME | Lluvia=1.20 mm | Pulsos=6 | Alarma=NO
+PULSO | Lluvia=1.40 mm | Pulsos=7 | Alarma=SI
+REARME | Lluvia=1.40 mm | Pulsos=7 | Alarma=NO
+PULSO | Lluvia=1.60 mm | Pulsos=8 | Alarma=SI
+REARME | Lluvia=1.60 mm | Pulsos=8 | Alarma=NO
+PULSO | Lluvia=1.80 mm | Pulsos=9 | Alarma=SI
+REARME | Lluvia=1.80 mm | Pulsos=9 | Alarma=NO
+PULSO | Lluvia=2.00 mm | Pulsos=10 | Alarma=SI
+REARME | Lluvia=2.00 mm | Pulsos=10 | Alarma=NO
+
+[H2_inicial]
+PULSO | Lluvia=0.20 mm | Pulsos=1 | Alarma=SI
+PULSO | Lluvia=0.40 mm | Pulsos=2 | Alarma=SI
+PULSO | Lluvia=0.60 mm | Pulsos=3 | Alarma=SI
+PULSO | Lluvia=0.80 mm | Pulsos=4 | Alarma=SI
+PULSO | Lluvia=1.00 mm | Pulsos=5 | Alarma=SI

@@ -1,0 +1,7 @@
+id,tipo,estacion,codigo_estacion,fecha,hora,temperatura_c,humedad_relativa_pct,precipitacion_origen_mm,pulsos_esperados,precipitacion_representada_mm,error_absoluto_mm,activaciones_esperadas,procedimiento
+H1,historico,SATIPO,4725C4EA,2026-12-02,15:00,26.9,75,0.0,0,0.00,0.00,0,Observar durante 5 s simulados
+H2,historico,SATIPO,4725C4EA,2026-12-02,11:00,24.0,92,1.2,6,1.20,0.00,1,Aplicar 6 pulsos sin reconocer entre ellos
+H3,historico,SATIPO,4725C4EA,2026-12-02,14:00,23.6,91,0.9,5,1.00,0.10,1,Aplicar 5 pulsos sin reconocer entre ellos
+T1,controlado,,,,,25.0,98,,0,0.00,,0,Observar durante 5 s simulados
+T2,controlado,,,,,26.9,75,,2,0.40,,2,Mantener primer cierre y reconocer con R antes del segundo cierre
+T3,controlado,,,,,26.9,75,,10,2.00,,10,Aplicar 10 cierres y reconocer con R despues de cada uno
