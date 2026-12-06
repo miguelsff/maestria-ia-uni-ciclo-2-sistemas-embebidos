@@ -1,0 +1,9 @@
+INICIO i=1
+CIERRE motivo=frio_presente i=1 orden_us=15889244
+MUESTRA i=1 n=1 T_C=0.0000 HR_pct=38.0000
+MUESTRA i=1 n=2 T_C=0.0000 HR_pct=38.0000
+MUESTRA i=1 n=3 T_C=0.0000 HR_pct=38.0000
+MUESTRA i=1 n=4 T_C=0.0000 HR_pct=38.0000
+MUESTRA i=1 n=5 T_C=0.0000 HR_pct=38.0000
+RESUMEN i=1 T_C=0.0000 HR_pct=38.0000 pulsos=0 lluvia_mm=0.0000 validos=1 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=frio_presente servo_deg=90 tonos=1 latencia_ms=NA
+INICIO i=2

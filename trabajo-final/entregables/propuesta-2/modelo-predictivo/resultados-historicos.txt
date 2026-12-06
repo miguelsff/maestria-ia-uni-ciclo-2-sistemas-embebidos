@@ -1,0 +1,42 @@
+Imata · 83253 registros · 2015-01-01 00:00:00 a 2024-06-30 23:00:00
+Entrenamiento: 37904 horas evaluables, 3882 positivas
+Validación: 5458 horas evaluables, 578 positivas
+Prueba: 8581 horas evaluables, 710 positivas
+
+Tres sensores · umbral 0.302830
+VP 570, FP 302, FN 140, VN 7569
+Precisión 0.6537, sensibilidad 0.8028, F1 0.7206
+Cruces observados 401, evaluables 367, anticipados 344
+Primer aviso a 1 paso horario: 113, a 2 pasos: 231
+Orden de entradas: TEMP, cambio_2h, HR, lluvia_6h
+Coeficientes en unidades originales: [-1.19910573 -0.31348697 -0.04315348 -0.26539006] constante: 3.91332925
+Casos históricos (las temperaturas futuras solo califican el aviso):
+A6  2023-01-09 20:00:00  T=1.7 °C  cambio=-5.1 °C  HR=84 %  lluvia=0 mm  p=0.462257  aviso=sí  +1h=0.5 °C  +2h=-0.1 °C
+A7  2023-01-09 21:00:00  T=0.5 °C  cambio=-3.2 °C  HR=87 %  lluvia=0 mm  p=0.637050  aviso=sí  +1h=-0.1 °C  +2h=-0.9 °C
+B6  2023-01-01 06:00:00  T=1.6 °C  cambio=0.6 °C  HR=100 %  lluvia=1.4 mm  p=0.053140  aviso=no  +1h=2.4 °C  +2h=4 °C
+C6  2023-01-05 19:00:00  T=1.9 °C  cambio=-5.3 °C  HR=87 %  lluvia=0 mm  p=0.387498  aviso=sí  +1h=1.4 °C  +2h=0.4 °C
+D6  2023-01-11 23:00:00  T=2.1 °C  cambio=-0.7 °C  HR=84 %  lluvia=0 mm  p=0.118132  aviso=no  +1h=0.4 °C  +2h=-1.4 °C
+
+Sin pluviómetro · umbral 0.253644
+VP 590, FP 369, FN 120, VN 7502
+Precisión 0.6152, sensibilidad 0.8310, F1 0.7070
+Cruces observados 401, evaluables 367, anticipados 349
+Primer aviso a 1 paso horario: 103, a 2 pasos: 246
+
+Solo temperatura y su cambio · umbral 0.308086
+VP 537, FP 381, FN 173, VN 7490
+Precisión 0.5850, sensibilidad 0.7563, F1 0.6597
+Cruces observados 401, evaluables 367, anticipados 344
+Primer aviso a 1 paso horario: 138, a 2 pasos: 206
+
+Umbral de temperatura actual (puntaje = -T) · umbral -1.600000
+VP 519, FP 645, FN 191, VN 7226
+Precisión 0.4459, sensibilidad 0.7310, F1 0.5539
+Cruces observados 401, evaluables 367, anticipados 335
+Primer aviso a 1 paso horario: 151, a 2 pasos: 184
+
+Extrapolación a 2 h (puntaje = -(T + cambio_2h)) · umbral 0.100000
+VP 527, FP 640, FN 183, VN 7231
+Precisión 0.4516, sensibilidad 0.7423, F1 0.5615
+Cruces observados 401, evaluables 367, anticipados 317
+Primer aviso a 1 paso horario: 89, a 2 pasos: 228

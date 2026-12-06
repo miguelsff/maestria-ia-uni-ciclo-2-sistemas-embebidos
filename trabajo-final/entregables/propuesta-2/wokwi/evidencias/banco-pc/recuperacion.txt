@@ -1,0 +1,107 @@
+# Banco C++ en PC. Perifericos sustituidos. Reloj de prueba sin coste de calculo.
+# latencia_ms y orden_us no son mediciones del Arduino ni de Wokwi.
+INICIO i=1
+MUESTRA i=1 n=1 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=1 n=2 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=1 n=3 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=1 n=4 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=1 n=5 T_C=10.0000 HR_pct=60.0000
+RESUMEN i=1 T_C=10.0000 HR_pct=60.0000 pulsos=0 lluvia_mm=0.0000 validos=1 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=2
+SALIDA_PC servo_deg=0 cierres=0 tonos=0
+MUESTRA i=2 n=1 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=2 n=2 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=2 n=3 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=2 n=4 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=2 n=5 T_C=10.0000 HR_pct=60.0000
+RESUMEN i=2 T_C=10.0000 HR_pct=60.0000 pulsos=0 lluvia_mm=0.0000 validos=2 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=3
+SALIDA_PC servo_deg=0 cierres=0 tonos=0
+MUESTRA i=3 n=1 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=3 n=2 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=3 n=3 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=3 n=4 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=3 n=5 T_C=10.0000 HR_pct=60.0000
+RESUMEN i=3 T_C=10.0000 HR_pct=60.0000 pulsos=0 lluvia_mm=0.0000 validos=3 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=4
+SALIDA_PC servo_deg=0 cierres=0 tonos=0
+MUESTRA i=4 n=1 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=4 n=2 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=4 n=3 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=4 n=4 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=4 n=5 T_C=10.0000 HR_pct=60.0000
+RESUMEN i=4 T_C=10.0000 HR_pct=60.0000 pulsos=0 lluvia_mm=0.0000 validos=4 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=5
+SALIDA_PC servo_deg=0 cierres=0 tonos=0
+MUESTRA i=5 n=1 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=5 n=2 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=5 n=3 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=5 n=4 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=5 n=5 T_C=10.0000 HR_pct=60.0000
+RESUMEN i=5 T_C=10.0000 HR_pct=60.0000 pulsos=0 lluvia_mm=0.0000 validos=5 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=6
+SALIDA_PC servo_deg=0 cierres=0 tonos=0
+MUESTRA i=6 n=1 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=6 n=2 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=6 n=3 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=6 n=4 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=6 n=5 T_C=10.0000 HR_pct=60.0000
+RESUMEN i=6 T_C=10.0000 HR_pct=60.0000 pulsos=0 lluvia_mm=0.0000 validos=6 cambio2h_C=0.0000 lluvia6h_mm=0.0000 riesgo=0.000023 motivo=riesgo_bajo servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=7
+SALIDA_PC servo_deg=0 cierres=0 tonos=0
+MUESTRA i=7 n=1 T_C=10.0000 HR_pct=NA
+MUESTRA i=7 n=2 T_C=10.0000 HR_pct=NA
+MUESTRA i=7 n=3 T_C=10.0000 HR_pct=NA
+MUESTRA i=7 n=4 T_C=10.0000 HR_pct=NA
+MUESTRA i=7 n=5 T_C=10.0000 HR_pct=NA
+RESUMEN i=7 T_C=10.0000 HR_pct=NA pulsos=0 lluvia_mm=0.0000 validos=0 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=lectura_invalida servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=8
+SALIDA_PC servo_deg=0 cierres=0 tonos=0
+MUESTRA i=8 n=1 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=8 n=2 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=8 n=3 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=8 n=4 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=8 n=5 T_C=10.0000 HR_pct=60.0000
+RESUMEN i=8 T_C=10.0000 HR_pct=60.0000 pulsos=0 lluvia_mm=0.0000 validos=1 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=9
+SALIDA_PC servo_deg=0 cierres=0 tonos=0
+MUESTRA i=9 n=1 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=9 n=2 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=9 n=3 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=9 n=4 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=9 n=5 T_C=10.0000 HR_pct=60.0000
+RESUMEN i=9 T_C=10.0000 HR_pct=60.0000 pulsos=0 lluvia_mm=0.0000 validos=2 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=10
+SALIDA_PC servo_deg=0 cierres=0 tonos=0
+MUESTRA i=10 n=1 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=10 n=2 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=10 n=3 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=10 n=4 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=10 n=5 T_C=10.0000 HR_pct=60.0000
+RESUMEN i=10 T_C=10.0000 HR_pct=60.0000 pulsos=0 lluvia_mm=0.0000 validos=3 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=11
+SALIDA_PC servo_deg=0 cierres=0 tonos=0
+MUESTRA i=11 n=1 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=11 n=2 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=11 n=3 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=11 n=4 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=11 n=5 T_C=10.0000 HR_pct=60.0000
+RESUMEN i=11 T_C=10.0000 HR_pct=60.0000 pulsos=0 lluvia_mm=0.0000 validos=4 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=12
+SALIDA_PC servo_deg=0 cierres=0 tonos=0
+MUESTRA i=12 n=1 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=12 n=2 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=12 n=3 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=12 n=4 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=12 n=5 T_C=10.0000 HR_pct=60.0000
+RESUMEN i=12 T_C=10.0000 HR_pct=60.0000 pulsos=0 lluvia_mm=0.0000 validos=5 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=13
+SALIDA_PC servo_deg=0 cierres=0 tonos=0
+MUESTRA i=13 n=1 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=13 n=2 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=13 n=3 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=13 n=4 T_C=10.0000 HR_pct=60.0000
+MUESTRA i=13 n=5 T_C=10.0000 HR_pct=60.0000
+RESUMEN i=13 T_C=10.0000 HR_pct=60.0000 pulsos=0 lluvia_mm=0.0000 validos=6 cambio2h_C=0.0000 lluvia6h_mm=0.0000 riesgo=0.000023 motivo=riesgo_bajo servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=14
+SALIDA_PC servo_deg=0 cierres=0 tonos=0

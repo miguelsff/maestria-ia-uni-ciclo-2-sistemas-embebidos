@@ -1,0 +1,32 @@
+Wokwi web · Arduino Uno · Imata · 5 de diciembre de 2026 (Lima)
+Extractos del monitor serial del primer intervalo de dos ejecuciones independientes.
+Estas dos pruebas de arranque se hicieron con la revisión inicial del programa, anterior al ajuste del filtro de lluvia.
+Los cuatro episodios de validación con el firmware definitivo se registraron en A.txt, B.txt, C.txt y D.txt.
+
+1. Arranque con los valores originales del diagrama (13,5 °C y 38 % de humedad).
+
+INICIO i=1
+MUESTRA i=1 n=1 T_C=13.5000 HR_pct=38.0000
+MUESTRA i=1 n=2 T_C=13.5000 HR_pct=38.0000
+MUESTRA i=1 n=3 T_C=13.5000 HR_pct=38.0000
+MUESTRA i=1 n=4 T_C=13.5000 HR_pct=38.0000
+MUESTRA i=1 n=5 T_C=13.5000 HR_pct=38.0000
+RESUMEN i=1 T_C=13.5000 HR_pct=38.0000 pulsos=0 lluvia_mm=0.0000 validos=1 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=2
+
+2. Reinicio con 0 °C como temperatura inicial del termómetro en el diagrama del navegador.
+Se usó el mismo programa que en el primer arranque. El diagrama de entrega conserva 13,5 °C.
+
+INICIO i=1
+CIERRE motivo=frio_presente i=1 orden_us=15889228
+MUESTRA i=1 n=1 T_C=0.0000 HR_pct=38.0000
+MUESTRA i=1 n=2 T_C=0.0000 HR_pct=38.0000
+MUESTRA i=1 n=3 T_C=0.0000 HR_pct=38.0000
+MUESTRA i=1 n=4 T_C=0.0000 HR_pct=38.0000
+MUESTRA i=1 n=5 T_C=0.0000 HR_pct=38.0000
+RESUMEN i=1 T_C=0.0000 HR_pct=38.0000 pulsos=0 lluvia_mm=0.0000 validos=1 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=frio_presente servo_deg=90 tonos=1 latencia_ms=NA
+INICIO i=2
+
+Estos registros confirman la lectura de los sensores y las órdenes del programa en Wokwi.
+orden_us indica el instante de la orden desde el arranque. Ninguno de los dos ensayos
+mide la latencia de un pronóstico ni corresponde a la secuencia histórica completa A–D.

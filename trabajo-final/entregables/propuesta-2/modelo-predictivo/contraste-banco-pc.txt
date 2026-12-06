@@ -1,0 +1,14 @@
+Prueba del sketch en PC con periféricos sustituidos. La latencia 0.000 impresa por el reloj de prueba no mide la respuesta del Arduino.
+
+Contraste del monitor: ..\wokwi\evidencias\banco-pc
+Caso   T °C     Δ2h °C  HR %   mm  p Python   p Arduino  ángulo  tonos  latencia ms
+A6    1.7000  -5.1000  84.00  0.0  0.462257   0.462257     90      1        0.000
+A7    0.5000  -3.2000  87.00  0.0  0.637050   0.637050     90      1           NA
+  A: diferencia máxima entre medias leídas y valores históricos 0.0000 °C / 0.0000 puntos porcentuales de humedad.
+B6    1.6000   0.6000 100.00  1.4  0.053140   0.053140      0      0           NA
+  B: diferencia máxima entre medias leídas y valores históricos 0.0000 °C / 0.0000 puntos porcentuales de humedad.
+C6    1.9000  -5.3000  87.00  0.0  0.387498   0.387498     90      1        0.000
+  C: diferencia máxima entre medias leídas y valores históricos 0.0000 °C / 0.0000 puntos porcentuales de humedad.
+D6    2.1000  -0.7000  84.00  0.0  0.118132   0.118132      0      0           NA
+  D: diferencia máxima entre medias leídas y valores históricos 0.0000 °C / 0.0000 puntos porcentuales de humedad.
+Decisiones al sexto intervalo: 4/4. Diferencia máxima de riesgo con las mismas entradas (incluye A7): 0.00000049.

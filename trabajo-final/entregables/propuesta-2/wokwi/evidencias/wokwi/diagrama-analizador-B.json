@@ -1,0 +1,305 @@
+{
+  "version": 1,
+  "author": "Grupo 3, sección C",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 165,
+      "left": -24,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-ds18b20",
+      "id": "term",
+      "top": -70,
+      "left": -100,
+      "attrs": {
+        "temperature": "0.7"
+      }
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": -82,
+      "left": 36,
+      "attrs": {
+        "humidity": "100"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "lluvia",
+      "top": -49,
+      "left": 204,
+      "attrs": {
+        "color": "blue",
+        "key": "P",
+        "label": "Lluvia"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 43,
+      "left": -150,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 71,
+      "left": -13,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo",
+      "top": 186,
+      "left": 339,
+      "attrs": {
+        "horn": "single",
+        "hornColor": "#ffc844"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "piezo",
+      "top": 27,
+      "left": 338,
+      "attrs": {
+        "volume": "0.35"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "rotTemp",
+      "top": -124,
+      "left": -147,
+      "attrs": {
+        "text": "TEMPERATURA\nAire exterior (°C)"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "rotHr",
+      "top": -124,
+      "left": 14,
+      "attrs": {
+        "text": "HUMEDAD\nAire exterior (%)"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "rotP",
+      "top": -124,
+      "left": 177,
+      "attrs": {
+        "text": "LLUVIA\nP = 0,1 mm por pulso"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "rotB",
+      "top": -20,
+      "left": 331,
+      "attrs": {
+        "text": "ALARMA\nTono de 0,5 s"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "rotM",
+      "top": 144,
+      "left": 334,
+      "attrs": {
+        "text": "VENTANA\n0° abierta  /  90° cerrada"
+      }
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": 239,
+      "left": 332,
+      "attrs": {
+        "channelNames": "Contacto_D2",
+        "filename": "fitotoldo-caso-b-d2"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "term:DQ",
+      "uno:4",
+      "green",
+      [
+        "v95",
+        "h238"
+      ]
+    ],
+    [
+      "r1:2",
+      "term:DQ",
+      "green",
+      [
+        "h12"
+      ]
+    ],
+    [
+      "term:VCC",
+      "r1:1",
+      "red",
+      [
+        "v22",
+        "h-88"
+      ]
+    ],
+    [
+      "r1:1",
+      "uno:5V",
+      "red",
+      [
+        "h-18",
+        "v350",
+        "h325"
+      ]
+    ],
+    [
+      "term:GND",
+      "uno:GND.2",
+      "black",
+      [
+        "v11",
+        "h-87",
+        "v397",
+        "h365"
+      ]
+    ],
+    [
+      "dht:SDA",
+      "uno:5",
+      "teal",
+      [
+        "v75",
+        "h100"
+      ]
+    ],
+    [
+      "r2:2",
+      "dht:SDA",
+      "teal",
+      [
+        "h12"
+      ]
+    ],
+    [
+      "dht:VCC",
+      "r2:1",
+      "red",
+      [
+        "v32",
+        "h-70"
+      ]
+    ],
+    [
+      "r2:1",
+      "r1:1",
+      "red",
+      [
+        "h-10",
+        "v-19"
+      ]
+    ],
+    [
+      "dht:GND",
+      "term:GND",
+      "black",
+      [
+        "v17",
+        "h-180"
+      ]
+    ],
+    [
+      "lluvia:1.l",
+      "uno:2",
+      "blue",
+      [
+        "h-16",
+        "v130"
+      ]
+    ],
+    [
+      "lluvia:2.r",
+      "uno:GND.3",
+      "black",
+      [
+        "h24",
+        "v424",
+        "h-137"
+      ]
+    ],
+    [
+      "piezo:2",
+      "uno:8",
+      "purple",
+      [
+        "v23",
+        "h-245"
+      ]
+    ],
+    [
+      "piezo:1",
+      "uno:GND.1",
+      "black",
+      [
+        "v35",
+        "h-311"
+      ]
+    ],
+    [
+      "servo:PWM",
+      "uno:9",
+      "orange",
+      [
+        "h-25",
+        "v-97",
+        "h-205"
+      ]
+    ],
+    [
+      "servo:V+",
+      "uno:5V",
+      "red",
+      [
+        "h-17",
+        "v145",
+        "h-198"
+      ]
+    ],
+    [
+      "servo:GND",
+      "uno:GND.2",
+      "black",
+      [
+        "h-8",
+        "v152",
+        "h-193"
+      ]
+    ],
+    [
+      "uno:2",
+      "logic:D0",
+      "blue",
+      []
+    ]
+  ],
+  "serialMonitor": {
+    "display": "always",
+    "newline": "lf"
+  }
+}

@@ -1,0 +1,44 @@
+INICIO i=1
+MUESTRA i=1 n=1 T_C=12.8750 HR_pct=47.0000
+MUESTRA i=1 n=2 T_C=12.8750 HR_pct=47.0000
+MUESTRA i=1 n=3 T_C=12.8750 HR_pct=47.0000
+MUESTRA i=1 n=4 T_C=12.8750 HR_pct=47.0000
+MUESTRA i=1 n=5 T_C=12.8750 HR_pct=47.0000
+RESUMEN i=1 T_C=12.8750 HR_pct=47.0000 pulsos=0 lluvia_mm=0.0000 validos=1 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=2
+MUESTRA i=2 n=1 T_C=11.3125 HR_pct=51.0000
+MUESTRA i=2 n=2 T_C=11.3125 HR_pct=51.0000
+MUESTRA i=2 n=3 T_C=11.3125 HR_pct=51.0000
+MUESTRA i=2 n=4 T_C=11.3125 HR_pct=51.0000
+MUESTRA i=2 n=5 T_C=11.3125 HR_pct=51.0000
+RESUMEN i=2 T_C=11.3125 HR_pct=51.0000 pulsos=0 lluvia_mm=0.0000 validos=2 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=3
+MUESTRA i=3 n=1 T_C=9.6875 HR_pct=57.0000
+MUESTRA i=3 n=2 T_C=9.6875 HR_pct=57.0000
+MUESTRA i=3 n=3 T_C=9.6875 HR_pct=57.0000
+MUESTRA i=3 n=4 T_C=9.6875 HR_pct=57.0000
+MUESTRA i=3 n=5 T_C=9.6875 HR_pct=57.0000
+RESUMEN i=3 T_C=9.6875 HR_pct=57.0000 pulsos=0 lluvia_mm=0.0000 validos=3 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=4
+MUESTRA i=4 n=1 T_C=7.1875 HR_pct=67.0000
+MUESTRA i=4 n=2 T_C=7.1875 HR_pct=67.0000
+MUESTRA i=4 n=3 T_C=7.1875 HR_pct=67.0000
+MUESTRA i=4 n=4 T_C=7.1875 HR_pct=67.0000
+MUESTRA i=4 n=5 T_C=7.1875 HR_pct=67.0000
+RESUMEN i=4 T_C=7.1875 HR_pct=67.0000 pulsos=0 lluvia_mm=0.0000 validos=4 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=5
+MUESTRA i=5 n=1 T_C=4.3125 HR_pct=75.0000
+MUESTRA i=5 n=2 T_C=4.3125 HR_pct=75.0000
+MUESTRA i=5 n=3 T_C=4.3125 HR_pct=75.0000
+MUESTRA i=5 n=4 T_C=4.3125 HR_pct=75.0000
+MUESTRA i=5 n=5 T_C=4.3125 HR_pct=75.0000
+RESUMEN i=5 T_C=4.3125 HR_pct=75.0000 pulsos=0 lluvia_mm=0.0000 validos=5 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=historial_incompleto servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=6
+MUESTRA i=6 n=1 T_C=1.8750 HR_pct=87.0000
+MUESTRA i=6 n=2 T_C=1.8750 HR_pct=87.0000
+MUESTRA i=6 n=3 T_C=1.8750 HR_pct=87.0000
+MUESTRA i=6 n=4 T_C=1.8750 HR_pct=87.0000
+MUESTRA i=6 n=5 T_C=1.8750 HR_pct=87.0000
+CIERRE motivo=riesgo_previsto i=6 orden_us=180110716
+RESUMEN i=6 T_C=1.8750 HR_pct=87.0000 pulsos=0 lluvia_mm=0.0000 validos=6 cambio2h_C=-5.3125 lluvia6h_mm=0.0000 riesgo=0.395573 motivo=riesgo_previsto servo_deg=90 tonos=1 latencia_ms=0.256
+INICIO i=7

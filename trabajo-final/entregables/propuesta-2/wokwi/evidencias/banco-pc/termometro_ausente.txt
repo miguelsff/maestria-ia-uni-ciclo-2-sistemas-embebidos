@@ -1,0 +1,11 @@
+# Banco C++ en PC. Perifericos sustituidos. Reloj de prueba sin coste de calculo.
+# latencia_ms y orden_us no son mediciones del Arduino ni de Wokwi.
+INICIO i=1
+MUESTRA i=1 n=1 T_C=NA HR_pct=80.0000
+MUESTRA i=1 n=2 T_C=NA HR_pct=80.0000
+MUESTRA i=1 n=3 T_C=NA HR_pct=80.0000
+MUESTRA i=1 n=4 T_C=NA HR_pct=80.0000
+MUESTRA i=1 n=5 T_C=NA HR_pct=80.0000
+RESUMEN i=1 T_C=NA HR_pct=80.0000 pulsos=0 lluvia_mm=0.0000 validos=0 cambio2h_C=NA lluvia6h_mm=NA riesgo=NA motivo=lectura_invalida servo_deg=0 tonos=0 latencia_ms=NA
+INICIO i=2
+SALIDA_PC servo_deg=0 cierres=0 tonos=0

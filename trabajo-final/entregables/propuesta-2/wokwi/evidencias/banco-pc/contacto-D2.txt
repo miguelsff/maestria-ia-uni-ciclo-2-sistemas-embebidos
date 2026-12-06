@@ -1,0 +1,5 @@
+# Banco C++ en PC. Entrada VCD de Wokwi; los resultados son del banco.
+D2 grabado, ventana de interrupcion 0 us, bloqueo loop (0, 0): [2, 3, 3, 2], total=10
+D2 grabado, ventana de interrupcion 16 us, bloqueo loop (0, 0): [2, 3, 3, 2], total=10
+D2 grabado, ventana de interrupcion 64 us, bloqueo loop (1900000, 3500000): [2, 3, 3, 2], total=10
+Arranque cerrado, espurio y reapertura corta: [2]

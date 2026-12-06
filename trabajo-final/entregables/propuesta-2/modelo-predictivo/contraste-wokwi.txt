@@ -1,0 +1,18 @@
+Pruebas del 5 de diciembre de 2026 (Lima). Arduino Uno en Wokwi web. Comparación del riesgo con scikit-learn 1.7.1 usando las lecturas del circuito.
+La latencia se mide desde que están disponibles las cuatro entradas hasta la orden al servo, en tiempo del Uno simulado.
+NA indica que el programa no emitió una nueva orden de cierre.
+El circuito y el modelo de Python concuerdan en las cuatro decisiones del sexto intervalo.
+SHA-256 del archivo de firmware entregado (wokwi/sketch.ino): 92e44992f07355a476301df040ef973647e0f1444afced6368f4524d1d528aa9
+
+Contraste del monitor: ..\wokwi\evidencias\wokwi
+Caso   T °C     Δ2h °C  HR %   mm  p Python   p Arduino  ángulo  tonos  latencia ms
+A6    1.6875  -5.1250  84.00  0.0  0.467936   0.467936     90      1        0.260
+A7    0.5000  -3.1875  87.00  0.0  0.636143   0.636143     90      1           NA
+  A: diferencia máxima entre medias leídas y valores históricos 0.0250 °C / 0.0000 puntos porcentuales de humedad.
+B6    1.6250   0.6250 100.00  1.4  0.051269   0.051269      0      0           NA
+  B: diferencia máxima entre medias leídas y valores históricos 0.0250 °C / 0.0000 puntos porcentuales de humedad.
+C6    1.8750  -5.3125  87.00  0.0  0.395573   0.395573     90      1        0.256
+  C: diferencia máxima entre medias leídas y valores históricos 0.0250 °C / 0.0000 puntos porcentuales de humedad.
+D6    2.1250  -0.6875  84.00  0.0  0.114646   0.114646      0      0           NA
+  D: diferencia máxima entre medias leídas y valores históricos 0.0250 °C / 0.0000 puntos porcentuales de humedad.
+Decisiones al sexto intervalo: 4/4. Diferencia máxima de riesgo con las mismas entradas (incluye A7): 0.00000043.
